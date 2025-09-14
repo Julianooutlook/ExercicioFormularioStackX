@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<!-- Estilo para dar aparencia -->
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: rgb(32, 31, 31);
+        box-sizing: border-box;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 2%;
+    }
+
+    h1 {
+        color: rgba(255, 255, 255, 0.808);
+        box-shadow: 0 4px 10px rgba(51, 51, 51, 0.945);
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    h2 {
+        color: rgba(255, 255, 255, 0.925);
+        margin-top: 2rem;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        box-shadow: 0 4px 10px rgba(51, 51, 51, 0.945);
+        padding: 4rem;
+        border-radius: 1rem;
+        
+    }
+
+    label {
+        font-size: larger;
+        color: rgba(255, 255, 255, 0.781);
+        box-shadow: 0 4px 10px rgba(0, 238, 255, 0.945);
+        padding: 1rem;
+        border-radius: 1rem;
+    }
+
+    #nome, #email {
+        height: 24px auto;
+        background: transparent;
+        border-color: transparent;
+        color:rgba(0, 238, 255, 0.945);
+        border-radius: 10px;
+        padding: 4px;
+        font-size: 1rem;
+    
+    }
+
+    #idade {
+        
+        height: 24px auto;
+        background: transparent;
+        border-color: transparent;
+        color:rgba(0, 238, 255, 0.945);
+        border-radius: 10px;
+        padding: 4px;
+        appearance: none;
+    }
+
+    #idade::-webkit-inner-spin-button,
+    #idade::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+    }
+
+    #button {
+      width: 12em;
+      height: 2.5em;
+      cursor: pointer;
+      margin-left: 22%;  
+      border-radius: 10px;
+      background-color: rgba(0, 238, 255, 0.945);
+      box-shadow: 0 4px 10px rgba(255, 255, 255, 0.712);
+      font-weight: 700;
+      font-size: 0.9em;
+    }
+
+
+</style>
+
+<body>
+    <Header>
+        <h1>Formulário Imobiliária FakeHouse</h1>
+    </Header>
+    <section>
+        <h2>Preencha o Formulário que entraremos em contato</h2>
+        <!-- Esta seção recebe o nome do usuário, com propriedade required pra obrigar preenchimento  -->
+        <form action="">
+            <label for="Nome">Nome:
+                <input type="text" id="nome" name="nome"  required /> 
+            </label>
+        <!-- Esta seção recebe o email do usuário, com propriedade required pra obrigar preenchimento -->
+            <label for="E-mail">E-mail:
+                <input type="email" id="email" name="email"  required />
+            </label>
+        <!-- Esta seção recebe a idade do usuário, com propriedade required pra obrigar preenchimento -->
+            <label for="Idade">Idade:
+                <input type="number" id="idade" name="idade"  required />
+            </label>
+        <!-- Este botão envia os dados -->
+            <input type="submit" id="button" />
+        </form>
+    </section>
+    
+</body>
+</html>
